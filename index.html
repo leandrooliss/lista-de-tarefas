@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Listas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat&family=Numans&display=swap" rel="stylesheet" />
+    <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+
+    <main class="container">
+
+        <section class="container__listas">
+            <section class="container__lista">
+                <h2 class="lista__titulo">Lista de Tarefas</h2>
+                <hr />
+                <ul id="lista-abertos">      
+                    
+                    <!-- <li class="lista__item">
+                        <div class="item__container">
+                            <div class="item__rotulo">
+                                <label for="checkbox-1" class="item__label">
+                                    <input type="checkbox" class="item__checkbox" id="checkbox-1"/>
+                                </label>
+                                <p class="item__nome">
+                                    Desenvolver Portifólio
+                                </p>
+                            </div>
+                            <div class="item__botoes">
+                                <button class="item__botao">
+                                    <img src="img/edit.svg" alt="Editar item" />
+                                </button>
+                                <button class="item__botao">
+                                    <img src="img/delete.svg" alt="Deletar item" />
+                                </button>
+                            </div>
+                        </div>
+                        <p class="item__data">Terça-feira (14/01/2025) às 20h00</p>
+                    </li>        -->
+
+                </ul>
+                <p class="lista__aviso" >
+                    Sua lista ainda está vazia. Para adicionar um item,  utilize o botão abaixo.
+                </p>
+            </section>
+
+            <section class="container__lista" id="container-fechados">
+                <h2 class="lista__titulo">Concluídas</h2>
+                <hr />
+                <ul id="lista-fechados">     
+                    
+                </ul>
+            </section>
+        </section>
+        
+        <footer class="container__rodape">
+            <form class="rodape__adicionar">
+                <input type="text" placeholder="Adicionar um item" class="adicionar__input" id="input-adicionar"/>
+                <button class="adicionar__botao" id="botao-adicionar">
+                    <img src="img/add.svg" alt="botão de adicionar item" />
+                </button>
+            </form>
+            <!-- <button class="rodape__menu">
+                <img src="img/menu.svg" alt="botão para abrir menu" />
+            </button> -->
+        </footer>
+
+    </main>
+
+    <script src="index.js" type="module"></script>
+</body>
+</html>

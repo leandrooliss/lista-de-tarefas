@@ -1,0 +1,75 @@
+.lista__item:not(:first-child){
+    margin-top: 16px;
+}
+
+.item__container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item__rotulo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.item__label{
+    height: 24px;
+    width: 24px;
+    border: 2px solid var(--branco);
+    border-radius: 4px;
+    background-color: var(--preto);
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.checked{
+    background-color: var(--branco);
+    position: relative;
+}
+
+.item__label.checked::after{
+    content:"";
+    width: 5px;
+    height: 14px;
+    border-top: 2px solid var(--preto);
+    border-left: 2px solid var(--preto);
+    transform: rotate(-140deg);
+    margin-top: -2px;
+}
+
+.item__checkbox{
+    display: none;
+}
+
+.item__nome{
+    font-family: var(--fonte-texto);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    color: var(--branco);
+}
+
+.item__botoes{
+    display: flex;
+    gap: 8px;
+}
+
+.item__botao{
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.item__data{
+    font-family: var(--fonte-texto);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 20px;
+    color: var(--branco);
+    margin-top: 8px;
+}

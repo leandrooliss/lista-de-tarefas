@@ -1,0 +1,54 @@
+.container__rodape{
+    height: 80px;
+    width: 100%;
+    background-color: var(--preto);
+    border-top: 2px solid var(--branco);
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 0px 30px;
+}
+
+.rodape__adicionar{
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.adicionar__botao{
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.adicionar__input{
+    width: 100%;
+    background: transparent;
+    border: none;
+    font-family: var(--fonte-texto);
+    font-size: 20px;
+    color: var(--cinza);
+}
+
+.adicionar__input:focus{
+    outline: none;
+    /* border-bottom: 1px solid var(--cinza); */
+}
+
+.rodape__menu{
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+@media screen and (min-width: 520px) {
+    
+    .container__rodape{
+        position: sticky;
+    }
+
+}

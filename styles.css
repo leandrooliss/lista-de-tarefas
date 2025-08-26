@@ -1,0 +1,31 @@
+@import url("styles/lista.css");
+@import url("styles/item.css");
+@import url("styles/rodape.css");
+
+:root{
+    --preto: #1e1f21;
+    --branco: #efefef;
+    --cinza: #bcbcbc;
+    --fundo: #2c2c2c;
+    --fonte-titulo: "Krona One", sans-serif;
+    --fonte-texto: 'Numans', sans-serif;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    background-color: var(--fundo);
+}
+
+@media screen and (min-width: 520px) {
+
+    body{
+        padding: 40px;
+    }
+
+}
